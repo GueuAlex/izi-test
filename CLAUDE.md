@@ -53,4 +53,10 @@ Never name the sticker technology in any text a volunteer can see (UI, app label
 
 ## Release
 
-A release APK needs a signing key. Keep the keystore and `key.properties` out of git (already ignored).
+```bash
+flutter build apk --release --target-platform android-arm,android-arm64
+```
+
+- Signed with `android/app/izi-test-release.jks`, passwords in `android/key.properties`. Both are git-ignored (the repo is public): never commit them, never print the passwords. Without them the release build fails instead of falling back to the debug key.
+- ARM only: `packaging.jniLibs.excludes` drops the plugins' x86 libraries.
+- `minSdk` stays `flutter.minSdkVersion` (Android 7): Flutter rewrites any lower value at build time.
