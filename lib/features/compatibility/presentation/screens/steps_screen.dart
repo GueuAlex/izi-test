@@ -93,7 +93,7 @@ class StepsScreen extends ConsumerWidget {
                 onPressed: controller.openCamera,
               ),
               LinkTextButton(
-                label: 'Je n’ai pas d’autre écran',
+                label: 'Passer à l’étape suivante',
                 onPressed: controller.skipQr,
               ),
             ],

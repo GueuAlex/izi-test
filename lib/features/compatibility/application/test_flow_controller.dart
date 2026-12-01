@@ -155,7 +155,7 @@ class TestFlowController extends Notifier<TestFlowState> {
     }
   }
 
-  /// « Je n'ai pas d'autre écran » : le QR sera verifie sur place
+  /// « Passer a l'etape suivante » : le QR sera verifie sur place
   void skipQr() {
     _stopCountdown();
     state = state.copyWith(

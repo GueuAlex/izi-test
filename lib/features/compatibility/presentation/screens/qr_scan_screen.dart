@@ -150,7 +150,7 @@ class _QrScanScreenState extends ConsumerState<QrScanScreen> {
                       const SizedBox(height: AppSpacing.sm),
                     ],
                     LinkTextButton(
-                      label: 'Je n’ai pas d’autre écran',
+                      label: 'Passer à l’étape suivante',
                       color: Colors.white,
                       onPressed: controller.skipQr,
                     ),
